@@ -1,0 +1,830 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SGR | DGGEI — Ministerio de Salud de La Rioja</title>
+    <meta
+      name="description"
+      content="SGR es el sistema de gestión que centraliza registros, circuitos administrativos e indicadores del Ministerio de Salud Pública de La Rioja."
+    />
+    <meta name="theme-color" content="#1d7f54" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="DGGEI" />
+    <meta property="og:locale" content="es_AR" />
+    <meta
+      property="og:title"
+      content="SGR | DGGEI — Ministerio de Salud de La Rioja"
+    />
+    <meta
+      property="og:description"
+      content="Sistema de gestión que centraliza registros, circuitos administrativos e indicadores del Ministerio de Salud Pública de La Rioja."
+    />
+    <meta name="twitter:card" content="summary" />
+    <meta
+      name="twitter:title"
+      content="SGR | DGGEI — Ministerio de Salud de La Rioja"
+    />
+    <meta
+      name="twitter:description"
+      content="Sistema de gestión que centraliza registros, circuitos administrativos e indicadores del Ministerio de Salud Pública de La Rioja."
+    />
+    <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "SGR",
+        "applicationCategory": "HealthApplication",
+        "operatingSystem": "Web",
+        "inLanguage": "es-AR",
+        "description": "Sistema de gestión que centraliza registros, circuitos administrativos e indicadores del Ministerio de Salud Pública de La Rioja.",
+        "provider": {
+          "@type": "GovernmentOrganization",
+          "name": "Dirección General de Gestión Estratégica de la Información",
+          "parentOrganization": {
+            "@type": "GovernmentOrganization",
+            "name": "Ministerio de Salud Pública de la Provincia de La Rioja"
+          }
+        }
+      }
+    </script>
+  </head>
+  <body class="sgr-page">
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+    <div class="site-container">
+      <!-- Header -->
+      <header class="header">
+        <div class="container header-container">
+          <div class="logo">
+            <a href="index.html" class="logo-link">
+              <img
+                src="assets/logo-96.png"
+                alt=""
+                class="logo-image"
+                width="40"
+                height="40"
+              />
+              <span class="logo-text">DGGEI</span>
+              <span class="visually-hidden"
+                >— Dirección General de Gestión Estratégica de la Información</span
+              >
+            </a>
+          </div>
+
+          <!-- Desktop Navigation -->
+          <nav class="desktop-nav" aria-label="Navegación principal">
+            <a href="index.html" class="nav-link">Inicio</a>
+            <a href="nosotros.html" class="nav-link">Nosotros</a>
+            <a href="contacto.html" class="nav-link">Contacto</a>
+            <a href="descargas.html" class="nav-link">Descargas</a>
+            <a href="sgr.html" class="nav-link" aria-current="page">SGR</a>
+          </nav>
+
+          <div class="header-actions">
+            <a href="contacto.html" class="button primary-button">Contáctanos</a>
+          </div>
+
+          <!-- Mobile Menu Button -->
+          <button
+            class="mobile-menu-button"
+            type="button"
+            aria-label="Abrir menú"
+            aria-expanded="false"
+            aria-controls="mobile-nav"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="menu-icon"
+              aria-hidden="true"
+              focusable="false"
+            >
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="close-icon hidden"
+              aria-hidden="true"
+              focusable="false"
+            >
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+
+        <!-- Mobile Navigation -->
+        <div class="mobile-nav hidden" id="mobile-nav">
+          <nav class="container mobile-nav-container" aria-label="Navegación móvil">
+            <a href="index.html" class="nav-link">Inicio</a>
+            <a href="nosotros.html" class="nav-link">Nosotros</a>
+            <a href="contacto.html" class="nav-link">Contacto</a>
+            <a href="descargas.html" class="nav-link">Descargas</a>
+            <a href="sgr.html" class="nav-link" aria-current="page">SGR</a>
+            <a href="contacto.html" class="button primary-button full-width"
+              >Contáctanos</a
+            >
+          </nav>
+        </div>
+      </header>
+
+      <main id="contenido" tabindex="-1">
+        <!-- Contenido de ejemplo: reemplazar textos, módulos y datos por la información real del SGR. -->
+        <!-- Hero -->
+        <section class="sgr-hero" aria-labelledby="sgr-title">
+          <div class="container sgr-hero-grid">
+            <div class="sgr-hero-copy">
+              <p class="sgr-badge">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="14"
+                  height="14"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+                  <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+                  <rect x="14" y="14" width="7" height="7" rx="1"></rect>
+                  <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+                </svg>
+                Sistema de Gestión · SGR
+              </p>
+
+              <h1 class="sgr-title" id="sgr-title">
+                Toda la gestión sanitaria,
+                <span class="accent">en un solo sistema</span>
+              </h1>
+
+              <p class="sgr-lead">
+                SGR centraliza registros, circuitos administrativos e
+                indicadores del Ministerio de Salud Pública de La Rioja en una
+                única plataforma. Información confiable, trazable y actualizada
+                para decidir mejor.
+              </p>
+
+              <div class="sgr-actions">
+                <a href="#acceso" class="button primary-button"
+                  >Acceder al SGR</a
+                >
+                <a href="contacto.html" class="button outline-button"
+                  >Solicitar acceso</a
+                >
+              </div>
+
+              <p class="sgr-note">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <rect x="3" y="11" width="18" height="11" rx="2"></rect>
+                  <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                </svg>
+                Acceso exclusivo para personal autorizado del Ministerio de
+                Salud.
+              </p>
+            </div>
+
+            <!-- Vista previa decorativa del panel -->
+            <div class="sgr-preview" aria-hidden="true">
+              <div class="sgr-preview-bar">
+                <div class="sgr-preview-dots">
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                </div>
+                <span class="sgr-preview-label">Panel SGR</span>
+              </div>
+              <div class="sgr-preview-body">
+                <div class="sgr-preview-kpis">
+                  <div class="sgr-kpi">
+                    <p class="sgr-kpi-label">Registros</p>
+                    <p class="sgr-kpi-value">1.284</p>
+                  </div>
+                  <div class="sgr-kpi">
+                    <p class="sgr-kpi-label">Cobertura</p>
+                    <p class="sgr-kpi-value">92<small>%</small></p>
+                  </div>
+                  <div class="sgr-kpi">
+                    <p class="sgr-kpi-label">Pendientes</p>
+                    <p class="sgr-kpi-value">18</p>
+                  </div>
+                </div>
+                <div class="sgr-chart">
+                  <span class="sgr-bar" style="--h: 42%"></span>
+                  <span class="sgr-bar" style="--h: 58%"></span>
+                  <span class="sgr-bar" style="--h: 36%"></span>
+                  <span class="sgr-bar" style="--h: 72%"></span>
+                  <span class="sgr-bar" style="--h: 54%"></span>
+                  <span class="sgr-bar" style="--h: 86%"></span>
+                  <span class="sgr-bar" style="--h: 64%"></span>
+                </div>
+              </div>
+              <div class="sgr-float">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <circle cx="12" cy="12" r="9"></circle>
+                  <path d="m8.5 12.5 2.5 2.5 4.5-5"></path>
+                </svg>
+                <span class="sgr-float-text">
+                  <strong>Actualizado hoy</strong>
+                  <span class="sgr-float-meta"
+                    >Última sincronización 08:30</span
+                  >
+                </span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Indicadores -->
+        <section class="sgr-stats" aria-label="Indicadores del sistema">
+          <div class="container">
+            <div class="sgr-stats-grid">
+              <div class="sgr-stat">
+                <p class="sgr-stat-value">24/7</p>
+                <p class="sgr-stat-label">Disponibilidad del sistema</p>
+              </div>
+              <div class="sgr-stat">
+                <p class="sgr-stat-value">100%</p>
+                <p class="sgr-stat-label">Trazabilidad de registros</p>
+              </div>
+              <div class="sgr-stat">
+                <p class="sgr-stat-value">12</p>
+                <p class="sgr-stat-label">Módulos integrados</p>
+              </div>
+              <div class="sgr-stat">
+                <p class="sgr-stat-value">1.200+</p>
+                <p class="sgr-stat-label">Usuarios habilitados</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Qué es SGR -->
+        <section class="sgr-section" aria-labelledby="sgr-about-title">
+          <div class="container">
+            <div class="sgr-section-head">
+              <p class="sgr-badge">El sistema</p>
+              <h2 class="sgr-section-title" id="sgr-about-title">
+                Una plataforma pensada para el
+                <span class="accent">trabajo cotidiano</span>
+              </h2>
+              <p class="sgr-section-text">
+                SGR reúne en un solo entorno las tareas que antes se repartían
+                entre planillas, correos y sistemas aislados.
+              </p>
+            </div>
+
+            <div class="sgr-split">
+              <div class="sgr-copy">
+                <p>
+                  Cada registro queda asociado a una persona, un efector y un
+                  responsable, con historial de cambios y trazabilidad completa.
+                  Eso reduce la duplicación de datos y facilita las auditorías.
+                </p>
+                <p>
+                  La información se organiza por roles: cada usuario ve
+                  únicamente lo que necesita para su tarea, con permisos
+                  definidos por organismo y función.
+                </p>
+                <ul class="sgr-checklist">
+                  <li>
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="18"
+                      height="18"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                      focusable="false"
+                    >
+                      <path d="M20 6 9 17l-5-5"></path>
+                    </svg>
+                    Registro único de personas y prestaciones.
+                  </li>
+                  <li>
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="18"
+                      height="18"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                      focusable="false"
+                    >
+                      <path d="M20 6 9 17l-5-5"></path>
+                    </svg>
+                    Circuitos de solicitud, derivación y seguimiento.
+                  </li>
+                  <li>
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="18"
+                      height="18"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                      focusable="false"
+                    >
+                      <path d="M20 6 9 17l-5-5"></path>
+                    </svg>
+                    Reportes exportables para planificación y gestión.
+                  </li>
+                  <li>
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="18"
+                      height="18"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                      focusable="false"
+                    >
+                      <path d="M20 6 9 17l-5-5"></path>
+                    </svg>
+                    Control de accesos por rol y organismo.
+                  </li>
+                </ul>
+              </div>
+
+              <aside class="sgr-spec-card" aria-labelledby="sgr-spec-title">
+                <h3 class="sgr-spec-title" id="sgr-spec-title">
+                  Ficha del sistema
+                </h3>
+                <dl class="sgr-spec-list">
+                  <div class="sgr-spec-row">
+                    <dt>Tipo</dt>
+                    <dd>Sistema web</dd>
+                  </div>
+                  <div class="sgr-spec-row">
+                    <dt>Acceso</dt>
+                    <dd>Credenciales institucionales</dd>
+                  </div>
+                  <div class="sgr-spec-row">
+                    <dt>Cobertura</dt>
+                    <dd>Provincial</dd>
+                  </div>
+                  <div class="sgr-spec-row">
+                    <dt>Soporte</dt>
+                    <dd>Mesa de ayuda</dd>
+                  </div>
+                </dl>
+              </aside>
+            </div>
+          </div>
+        </section>
+
+        <!-- Módulos -->
+        <section
+          class="sgr-section sgr-section--muted"
+          aria-labelledby="sgr-modules-title"
+        >
+          <div class="container">
+            <div class="sgr-section-head">
+              <p class="sgr-badge">Módulos</p>
+              <h2 class="sgr-section-title" id="sgr-modules-title">
+                Todo lo que necesitás,
+                <span class="accent">en un mismo lugar</span>
+              </h2>
+              <p class="sgr-section-text">
+                Módulos conectados entre sí para evitar cargas duplicadas y
+                mantener la información consistente.
+              </p>
+            </div>
+
+            <div class="sgr-modules">
+              <article class="sgr-module">
+                <span class="sgr-module-icon">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                    focusable="false"
+                  >
+                    <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="9" cy="7" r="4"></circle>
+                    <line x1="19" y1="8" x2="19" y2="14"></line>
+                    <line x1="22" y1="11" x2="16" y2="11"></line>
+                  </svg>
+                </span>
+                <h3 class="sgr-module-title">Registro y admisión</h3>
+                <p class="sgr-module-text">
+                  Alta y actualización de personas con validación de datos y
+                  búsqueda por documento.
+                </p>
+              </article>
+
+              <article class="sgr-module">
+                <span class="sgr-module-icon">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                    focusable="false"
+                  >
+                    <path
+                      d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"
+                    ></path>
+                    <polyline points="14 2 14 8 20 8"></polyline>
+                    <line x1="16" y1="13" x2="8" y2="13"></line>
+                    <line x1="16" y1="17" x2="8" y2="17"></line>
+                  </svg>
+                </span>
+                <h3 class="sgr-module-title">Historia y prestaciones</h3>
+                <p class="sgr-module-text">
+                  Seguimiento de atenciones, prestaciones y antecedentes en una
+                  ficha única.
+                </p>
+              </article>
+
+              <article class="sgr-module">
+                <span class="sgr-module-icon">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                    focusable="false"
+                  >
+                    <rect x="3" y="4" width="18" height="18" rx="2"></rect>
+                    <line x1="16" y1="2" x2="16" y2="6"></line>
+                    <line x1="8" y1="2" x2="8" y2="6"></line>
+                    <line x1="3" y1="10" x2="21" y2="10"></line>
+                  </svg>
+                </span>
+                <h3 class="sgr-module-title">Turnos y derivaciones</h3>
+                <p class="sgr-module-text">
+                  Gestión de agendas, solicitudes y derivaciones entre
+                  efectores.
+                </p>
+              </article>
+
+              <article class="sgr-module">
+                <span class="sgr-module-icon">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                    focusable="false"
+                  >
+                    <path d="m7.5 4.27 9 5.15"></path>
+                    <path
+                      d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"
+                    ></path>
+                    <path d="m3.3 7 8.7 5 8.7-5"></path>
+                    <path d="M12 22V12"></path>
+                  </svg>
+                </span>
+                <h3 class="sgr-module-title">Farmacia y stock</h3>
+                <p class="sgr-module-text">
+                  Control de existencias, movimientos y trazabilidad de
+                  insumos.
+                </p>
+              </article>
+
+              <article class="sgr-module">
+                <span class="sgr-module-icon">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                    focusable="false"
+                  >
+                    <path d="M3 3v18h18"></path>
+                    <path d="M18 17V9"></path>
+                    <path d="M13 17V5"></path>
+                    <path d="M8 17v-3"></path>
+                  </svg>
+                </span>
+                <h3 class="sgr-module-title">Reportes y tableros</h3>
+                <p class="sgr-module-text">
+                  Indicadores en tiempo real y exportación para planificación
+                  sanitaria.
+                </p>
+              </article>
+
+              <article class="sgr-module">
+                <span class="sgr-module-icon">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                    focusable="false"
+                  >
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                    <path d="m9 12 2 2 4-4"></path>
+                  </svg>
+                </span>
+                <h3 class="sgr-module-title">Administración y roles</h3>
+                <p class="sgr-module-text">
+                  Usuarios, permisos y auditoría de accesos por organismo.
+                </p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- Cómo funciona -->
+        <section class="sgr-section" aria-labelledby="sgr-steps-title">
+          <div class="container">
+            <div class="sgr-section-head">
+              <p class="sgr-badge">Acceso</p>
+              <h2 class="sgr-section-title" id="sgr-steps-title">
+                Cómo empezar a usar
+                <span class="accent">el SGR</span>
+              </h2>
+              <p class="sgr-section-text">
+                En tres pasos podés obtener tus credenciales y comenzar a
+                operar en el sistema.
+              </p>
+            </div>
+
+            <div class="sgr-steps">
+              <article class="sgr-step">
+                <span class="sgr-step-number">1</span>
+                <h3 class="sgr-step-title">Solicitá tu alta</h3>
+                <p class="sgr-step-text">
+                  Completá el formulario con tu correo institucional y el área
+                  a la que pertenecés.
+                </p>
+              </article>
+              <article class="sgr-step">
+                <span class="sgr-step-number">2</span>
+                <h3 class="sgr-step-title">Validación de permisos</h3>
+                <p class="sgr-step-text">
+                  El referente de tu organismo aprueba el rol y los módulos
+                  habilitados.
+                </p>
+              </article>
+              <article class="sgr-step">
+                <span class="sgr-step-number">3</span>
+                <h3 class="sgr-step-title">Ingresá al sistema</h3>
+                <p class="sgr-step-text">
+                  Recibís tus credenciales y accedés desde cualquier navegador
+                  actualizado.
+                </p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- Acceso -->
+        <section class="sgr-access" id="acceso" aria-labelledby="sgr-access-title">
+          <div class="container">
+            <div class="sgr-access-panel">
+              <div class="sgr-access-content">
+                <p class="sgr-badge">Acceso institucional</p>
+                <h2 class="sgr-access-title" id="sgr-access-title">
+                  Ingresá al SGR con tus credenciales
+                </h2>
+                <p class="sgr-access-text">
+                  El acceso está reservado al personal habilitado del Ministerio
+                  de Salud Pública de La Rioja. Si todavía no tenés usuario,
+                  solicitá el alta a través del formulario de contacto.
+                </p>
+                <div class="sgr-access-actions">
+                  <!-- TODO: reemplazar "#" por la URL real del sistema SGR. -->
+                  <a href="#" class="button primary-button">Ingresar al SGR</a>
+                  <a href="contacto.html" class="button outline-button"
+                    >Solicitar acceso</a
+                  >
+                </div>
+                <p class="sgr-access-note">
+                  ¿Problemas para ingresar? Escribí a la mesa de ayuda:
+                  <a href="mailto:gestiondelainformacion.msp@gmail.com"
+                    >gestiondelainformacion.msp@gmail.com</a
+                  >.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <!-- Footer -->
+      <footer class="footer">
+        <div class="container">
+          <div class="footer-main">
+            <div class="footer-info">
+              <div class="logo">
+                <a href="index.html" class="logo-link">
+                  <img
+                    src="assets/logo-96.png"
+                    alt=""
+                    class="logo-image"
+                    width="40"
+                    height="40"
+                  />
+                  <span class="logo-text">DGGEI</span>
+                  <span class="visually-hidden"
+                    >— Dirección General de Gestión Estratégica de la
+                    Información</span
+                  >
+                </a>
+              </div>
+              <p class="footer-description">
+                Dirección General de Gestión Estratégica de la Información.
+                Transformando datos en conocimiento para una gestión pública más
+                eficiente.
+              </p>
+            </div>
+            <div class="footer-links">
+              <div class="footer-links-column">
+                <h3 class="footer-links-title">Enlaces rápidos</h3>
+                <nav class="footer-nav" aria-label="Enlaces rápidos">
+                  <a href="index.html" class="footer-link">Inicio</a>
+                  <a href="nosotros.html" class="footer-link">Nosotros</a>
+                  <a href="contacto.html" class="footer-link">Contacto</a>
+                  <a href="descargas.html" class="footer-link">Descargas</a>
+                  <a href="sgr.html" class="footer-link">SGR</a>
+                </nav>
+              </div>
+              <div class="footer-links-column">
+                <h3 class="footer-links-title">Servicios</h3>
+                <nav class="footer-nav" aria-label="Servicios">
+                  <a href="index.html#servicios" class="footer-link"
+                    >Gestión de datos</a
+                  >
+                  <a href="index.html#servicios" class="footer-link"
+                    >Análisis estadístico</a
+                  >
+                  <a href="index.html#servicios" class="footer-link"
+                    >Documentación digital</a
+                  >
+                  <a href="index.html#servicios" class="footer-link"
+                    >Capacitación</a
+                  >
+                </nav>
+              </div>
+              <div class="footer-links-column">
+                <h3 class="footer-links-title">Contacto</h3>
+                <nav class="footer-nav" aria-label="Contacto">
+                  <a
+                    href="mailto:gestiondelainformacion.msp@gmail.com"
+                    class="footer-link"
+                    >gestiondelainformacion.msp<wbr />@gmail.com</a
+                  >
+                  <a
+                    href="mailto:estadisticas.salud.msp@gmail.com"
+                    class="footer-link"
+                    >estadisticas.salud.msp<wbr />@gmail.com</a
+                  >
+                  <a href="contacto.html" class="footer-link"
+                    >Centro Administrativo Provincial, La Rioja</a
+                  >
+                </nav>
+              </div>
+            </div>
+          </div>
+          <div class="footer-bottom">
+            <p class="copyright">
+              &copy; <span id="current-year"></span> Dirección General de
+              Gestión Estratégica de la Información. Todos los derechos
+              reservados.
+            </p>
+            <div class="social-links">
+              <a
+                target="_blank"
+                rel="noopener noreferrer"
+                href="https://www.youtube.com/@GestiondelaInformacion-MSP"
+                class="social-link"
+                aria-label="Canal de YouTube de la Dirección General de Gestión Estratégica de la Información"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <path
+                    d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"
+                  ></path>
+                  <path d="m10 15 5-3-5-3z"></path>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
