@@ -304,6 +304,12 @@ a:hover {
   font-weight: 700;
 }
 
+.logo-image--sgr {
+  width: clamp(2.5rem, 2.2rem + 0.8vw, 3rem);
+  height: clamp(2.5rem, 2.2rem + 0.8vw, 3rem);
+  border-radius: 0;
+}
+
 .icon {
   flex: none;
   color: var(--brand);
@@ -984,9 +990,9 @@ a:hover {
 /* Franja de logos institucionales (blancos sobre el fondo gris) */
 .footer-logos {
   display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: clamp(1.25rem, 3vw, 2rem);
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.25rem;
   padding-bottom: 1.75rem;
 }
 
@@ -1002,7 +1008,7 @@ a:hover {
 }
 
 .footer-logo--marca {
-  height: clamp(1.75rem, 1.3rem + 1.1vw, 2.25rem);
+  height: clamp(2rem, 1.6rem + 1.4vw, 2.75rem);
 }
 
 .footer-bottom {
@@ -1142,6 +1148,12 @@ a:hover {
 
   .footer-links {
     grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer-logos {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
   }
 
   .footer-links-column:last-child {

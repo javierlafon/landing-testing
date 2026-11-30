@@ -66,3 +66,14 @@ Al generar componentes, vistas web, estilos CSS o interfaces para este proyecto,
   --border-subtle: #E2E8F0;
   --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
 }
+
+## 5. Guía de textos y contenido para `sgr.html`
+
+- **Tono y estilo:** Claro, directo, institucional y profesional. Textos breves orientados a lectura rápida (ideal para tarjetas o secciones compactas). Sin emojis dentro de las tarjetas ni listas extensas.
+- **Propósito del sistema:** Brindar a los efectores del primer nivel de atención herramientas digitales para analizar, monitorear y planificar su desempeño sanitario según datos poblacionales, acceso efectivo, calidad asistencial y uso de recursos.
+- **Módulos del sistema (estructura: título corto + descripción en 1 a 2 líneas):**
+  1. **Georreferenciamiento, Caracterización y Estratificación:** Mapa poblacional, grupos etarios, situación de salud, niveles de riesgo y listados operativos para priorizar una atención continua y personalizada.
+  2. **Monitoreo del Acceso Efectivo a Servicios Esenciales:** Medición de cobertura efectiva básica, acceso a servicios esenciales y desempeño del efector para detectar brechas y orientar intervenciones.
+  3. **Evaluación de la Calidad en el 1.º Nivel:** Autoevaluación de componentes clave de atención, fortalezas y oportunidades de mejora para impulsar la mejora continua.
+  4. **Planificación y Seguimiento de Acciones:** Metas por grupo de riesgo, cruce entre calidad, desempeño y servicios requeridos, y seguimiento prestacional para la planificación estratégica local.
+  5. **Planificación de la Inversión y Gestión Financiera:** Proyección de ingresos por Programa SUMAR, planificación según riesgo y desempeño, y uso eficiente de recursos para optimizar decisiones financieras.
