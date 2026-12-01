@@ -674,18 +674,6 @@ a:hover {
   object-fit: cover;
 }
 
-.team-avatar {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 100%;
-  height: 100%;
-  background-color: var(--brand-soft);
-  color: var(--brand);
-  font-size: 1.5rem;
-  font-weight: 700;
-}
-
 .team-name {
   margin-bottom: 0.25rem;
   font-size: 1.0625rem;
@@ -990,8 +978,9 @@ a:hover {
 /* Franja de logos institucionales (blancos sobre el fondo gris) */
 .footer-logos {
   display: flex;
-  flex-direction: column;
-  align-items: flex-start;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
   gap: 1.25rem;
   padding-bottom: 1.75rem;
 }
@@ -1001,6 +990,16 @@ a:hover {
   width: auto;
   max-width: 100%;
   height: auto;
+}
+
+.footer-logo-link {
+  display: inline-flex;
+  max-width: 100%;
+  border-radius: 0.25rem;
+}
+
+.footer-logo-link:hover {
+  opacity: 0.85;
 }
 
 .footer-logo--gobierno {
@@ -1142,18 +1141,8 @@ a:hover {
     grid-template-columns: repeat(2, 1fr);
   }
 
-  .team-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
   .footer-links {
     grid-template-columns: repeat(2, 1fr);
-  }
-
-  .footer-logos {
-    flex-direction: row;
-    align-items: center;
-    justify-content: space-between;
   }
 
   .footer-links-column:last-child {
@@ -1207,14 +1196,6 @@ a:hover {
     gap: 2rem;
   }
 
-  .team-grid {
-    grid-template-columns: repeat(3, 1fr);
-  }
-
-  .team-card--featured {
-    grid-column: 1 / -1;
-  }
-
   .team-card--featured .team-member {
     flex-direction: row;
     align-items: center;
@@ -1223,6 +1204,7 @@ a:hover {
   }
 
   .team-card--featured .team-photo {
+    flex: none;
     width: 7rem;
     height: 7rem;
     margin-bottom: 0;
@@ -1433,150 +1415,22 @@ a:hover {
   color: var(--brand);
 }
 
-/* Vista previa del panel (decorativa) ------------------------------------- */
+/* Vista previa del panel --------------------------------------------------- */
 .sgr-preview {
   position: relative;
   width: 100%;
-  max-width: 32rem;
+  max-width: 34rem;
   margin-inline: auto;
-  padding: 1.25rem;
+}
+
+.sgr-preview-image {
+  display: block;
+  width: 100%;
+  height: auto;
   border: 1px solid var(--sgr-border);
   border-radius: 1rem;
   background-color: var(--surface);
   box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
-}
-
-.sgr-preview-bar {
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-  padding-bottom: 1rem;
-  border-bottom: 1px solid var(--sgr-border);
-}
-
-.sgr-preview-dots {
-  display: flex;
-  gap: 0.375rem;
-}
-
-.sgr-preview-dots span {
-  width: 0.5rem;
-  height: 0.5rem;
-  border-radius: 50%;
-  background-color: #cbd5e1;
-}
-
-.sgr-preview-dots span:first-child {
-  background-color: var(--brand);
-}
-
-.sgr-preview-label {
-  margin-left: auto;
-  color: var(--text-muted);
-  font-size: 0.6875rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
-
-.sgr-preview-body {
-  display: flex;
-  flex-direction: column;
-  gap: 1rem;
-  padding-top: 1rem;
-}
-
-.sgr-preview-kpis {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 0.75rem;
-}
-
-.sgr-kpi {
-  padding: 0.75rem 0.875rem;
-  border: 1px solid var(--sgr-border);
-  border-radius: 0.75rem;
-  background-color: var(--sgr-bg);
-}
-
-.sgr-kpi-label {
-  margin: 0 0 0.25rem;
-  color: var(--text-muted);
-  font-size: 0.6875rem;
-  font-weight: 600;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
-}
-
-.sgr-kpi-value {
-  margin: 0;
-  color: var(--sgr-ink);
-  font-size: 1.25rem;
-  font-weight: 700;
-  line-height: 1.1;
-}
-
-.sgr-kpi-value small {
-  color: var(--brand);
-  font-size: 0.75rem;
-  font-weight: 600;
-}
-
-.sgr-chart {
-  display: flex;
-  align-items: flex-end;
-  gap: 0.5rem;
-  height: 7rem;
-  padding: 0.75rem;
-  border: 1px solid var(--sgr-border);
-  border-radius: 0.75rem;
-  background-color: var(--sgr-bg);
-}
-
-.sgr-bar {
-  flex: 1;
-  min-height: 0.5rem;
-  height: var(--h, 50%);
-  border-radius: 0.375rem 0.375rem 0 0;
-  background: linear-gradient(180deg, #34a06f 0%, var(--brand) 100%);
-  opacity: 0.85;
-}
-
-.sgr-float {
-  position: static;
-  display: flex;
-  align-items: center;
-  gap: 0.625rem;
-  max-width: 100%;
-  margin-top: 0.75rem;
-  padding: 0.75rem 1rem;
-  border-radius: 0.75rem;
-  background-color: rgba(30, 41, 59, 0.92);
-  color: #fff;
-  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.25);
-}
-
-.sgr-float svg {
-  flex: none;
-  color: #6ee7b7;
-}
-
-.sgr-float strong {
-  display: block;
-  color: #fff;
-  font-size: 0.8125rem;
-  font-weight: 600;
-}
-
-.sgr-float-text {
-  color: #fff;
-  font-size: 0.75rem;
-}
-
-.sgr-float-meta {
-  display: block;
-  color: #cbd5e1;
-  font-size: 0.75rem;
 }
 
 /* Indicadores ------------------------------------------------------------- */
@@ -1775,50 +1629,7 @@ a:hover {
   line-height: 1.6;
 }
 
-/* Pasos ------------------------------------------------------------------- */
-.sgr-steps {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 1.25rem;
-}
-
-.sgr-step {
-  padding: 1.25rem 1.5rem;
-  border: 1px solid var(--sgr-border);
-  border-radius: 0.75rem;
-  background-color: var(--surface);
-  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
-}
-
-.sgr-step-number {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 2.25rem;
-  height: 2.25rem;
-  margin-bottom: 0.75rem;
-  border-radius: 50%;
-  background-color: var(--brand);
-  color: #fff;
-  font-size: 0.9375rem;
-  font-weight: 700;
-}
-
-.sgr-step-title {
-  margin: 0 0 0.375rem;
-  color: var(--brand);
-  font-size: 1.125rem;
-  font-weight: 700;
-}
-
-.sgr-step-text {
-  margin: 0;
-  color: var(--text-muted);
-  font-size: 1rem;
-  line-height: 1.6;
-}
-
-/* Acceso ------------------------------------------------------------------ */
+/* Manual de usuario ------------------------------------------------------- */
 .sgr-access {
   padding-block: clamp(3rem, 6vw, 4.5rem);
   background-color: var(--sgr-bg);
@@ -1880,18 +1691,6 @@ a:hover {
   margin-top: 0.5rem;
 }
 
-.sgr-access .outline-button {
-  border-color: rgba(255, 255, 255, 0.35);
-  background-color: transparent;
-  color: #fff;
-}
-
-.sgr-access .outline-button:hover {
-  border-color: #fff;
-  background-color: rgba(255, 255, 255, 0.08);
-  color: #fff;
-}
-
 .sgr-access-note {
   margin: 0;
   color: #94a3b8;
@@ -1908,18 +1707,6 @@ a:hover {
 
 /* SGR — Responsive -------------------------------------------------------- */
 @media (min-width: 640px) {
-  .sgr-preview-kpis {
-    grid-template-columns: repeat(3, 1fr);
-  }
-
-  .sgr-float {
-    position: absolute;
-    left: -1rem;
-    bottom: 1.5rem;
-    max-width: 15rem;
-    margin: 0;
-  }
-
   .sgr-modules {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -1940,10 +1727,6 @@ a:hover {
   }
 
   .sgr-modules {
-    grid-template-columns: repeat(3, 1fr);
-  }
-
-  .sgr-steps {
     grid-template-columns: repeat(3, 1fr);
   }
 }
