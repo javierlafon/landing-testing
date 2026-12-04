@@ -3,10 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Descargas | DGGEI — Ministerio de Salud de La Rioja</title>
+    <title>Hechos Vitales | DGGEI — Ministerio de Salud de La Rioja</title>
     <meta
       name="description"
-      content="Descarga los Anuarios Vitales de La Rioja y otra documentación técnica con datos de salud de la provincia."
+      content="Anuarios Vitales de La Rioja: nacimientos, defunciones y otros hechos vitales de la provincia, con datos y anexos gráficos para descargar."
     />
     <meta name="theme-color" content="#ffffff" />
     <meta property="og:type" content="website" />
@@ -14,20 +14,20 @@
     <meta property="og:locale" content="es_AR" />
     <meta
       property="og:title"
-      content="Descargas | DGGEI — Ministerio de Salud de La Rioja"
+      content="Hechos Vitales | DGGEI — Ministerio de Salud de La Rioja"
     />
     <meta
       property="og:description"
-      content="Anuarios Vitales y documentación técnica para descargar con datos de salud de la provincia de La Rioja."
+      content="Nacimientos, defunciones y otros hechos vitales de La Rioja, con anuarios y anexos gráficos para descargar."
     />
     <meta name="twitter:card" content="summary" />
     <meta
       name="twitter:title"
-      content="Descargas | DGGEI — Ministerio de Salud de La Rioja"
+      content="Hechos Vitales | DGGEI — Ministerio de Salud de La Rioja"
     />
     <meta
       name="twitter:description"
-      content="Anuarios Vitales y documentación técnica para descargar con datos de salud de la provincia de La Rioja."
+      content="Nacimientos, defunciones y otros hechos vitales de La Rioja, con anuarios y anexos gráficos para descargar."
     />
     <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
     <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
@@ -67,8 +67,8 @@
             <a href="index.html" class="nav-link">Inicio</a>
             <a href="nosotros.html" class="nav-link">Nosotros</a>
             <a href="sgr.html" class="nav-link">SGR</a>
-            <a href="descargas.html" class="nav-link" aria-current="page"
-              >Descargas</a
+            <a href="hechos-vitales.html" class="nav-link" aria-current="page"
+              >Hechos Vitales</a
             >
             <a href="contacto.html" class="nav-link">Contacto</a>
           </nav>
@@ -129,8 +129,8 @@
             <a href="index.html" class="nav-link">Inicio</a>
             <a href="nosotros.html" class="nav-link">Nosotros</a>
             <a href="sgr.html" class="nav-link">SGR</a>
-            <a href="descargas.html" class="nav-link" aria-current="page"
-              >Descargas</a
+            <a href="hechos-vitales.html" class="nav-link" aria-current="page"
+              >Hechos Vitales</a
             >
             <a href="contacto.html" class="nav-link">Contacto</a>
             <a href="contacto.html" class="button primary-button full-width"
@@ -141,21 +141,101 @@
       </header>
 
       <main id="contenido" tabindex="-1">
-        <div class="container page-container">
-          <!-- Downloads Header -->
-          <div class="page-header">
-            <h1 class="page-title">Descargas</h1>
-            <p class="page-description">
-              Accede a los anuarios e informes estadísticos de la provincia
-            </p>
-          </div>
+        <!-- Hero -->
+        <section class="vitales-hero" aria-labelledby="vitales-title">
+          <div class="container vitales-hero-grid">
+            <div class="vitales-hero-copy">
+              <p class="vitales-badge">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="14"
+                  height="14"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <path d="M3 3v18h18"></path>
+                  <path d="M18 17V9"></path>
+                  <path d="M13 17V5"></path>
+                  <path d="M8 17v-3"></path>
+                </svg>
+                Estadísticas vitales · La Rioja
+              </p>
 
-          <!-- PDF Documents Section -->
-          <section class="downloads-section" aria-labelledby="documentos-title">
-            <h2 class="section-title" id="documentos-title">Documentos PDF</h2>
+              <h1 class="vitales-title" id="vitales-title">
+                Hechos <span class="accent">Vitales</span>
+              </h1>
+
+              <p class="vitales-lead">
+                Los hechos vitales registran los nacimientos, defunciones,
+                matrimonios y uniones convivenciales ocurridos en la provincia.
+                Son la base para analizar la dinámica demográfica y planificar
+                políticas sanitarias.
+              </p>
+
+              <div class="vitales-actions">
+                <a href="#documentos" class="button primary-button"
+                  >Ver anuarios</a
+                >
+                <a href="contacto.html" class="button outline-button"
+                  >Consultar</a
+                >
+              </div>
+
+              <p class="vitales-note">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <path d="M12 16v-4"></path>
+                  <path d="M12 8h.01"></path>
+                </svg>
+                Datos correspondientes a los anuarios 2021 y 2022.
+              </p>
+            </div>
+
+            <div class="vitales-preview">
+              <img
+                src="assets/hechos-vitales.png"
+                alt="Ilustración de ejemplo de un panel de estadísticas vitales con gráficos de nacimientos y defunciones"
+                class="vitales-preview-image"
+                width="1200"
+                height="900"
+                decoding="async"
+                fetchpriority="high"
+              />
+            </div>
+          </div>
+        </section>
+
+        <div class="container page-container">
+          <!-- Anuarios Section -->
+          <section
+            class="downloads-section"
+            id="documentos"
+            aria-labelledby="documentos-title"
+          >
+            <h2 class="section-title" id="documentos-title">
+              Anuarios Vitales
+            </h2>
             <p class="section-description">
-              Descarga los informes, anuarios y documentación técnica que
-              elaboramos
+              Descargá los anuarios y anexos gráficos con los datos de hechos
+              vitales de la provincia.
             </p>
 
             <div class="documents-grid">
@@ -449,7 +529,7 @@
                   <a href="index.html" class="footer-link">Inicio</a>
                   <a href="nosotros.html" class="footer-link">Nosotros</a>
                   <a href="sgr.html" class="footer-link">SGR</a>
-                  <a href="descargas.html" class="footer-link">Descargas</a>
+                  <a href="hechos-vitales.html" class="footer-link">Hechos Vitales</a>
                   <a href="contacto.html" class="footer-link">Contacto</a>
                 </nav>
               </div>
