@@ -1217,7 +1217,7 @@ a:hover {
 
 .vitales-preview {
   width: 100%;
-  max-width: 34rem;
+  max-width: min(34rem, 467px);
   margin-inline: auto;
 }
 
